@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keripik Pisang Makassar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fffaf2;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1603048719539-9ecb4f3c6f7e');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:70px;
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#FFD700;
+    color:#333;
+    text-decoration:none;
+    padding:14px 35px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffb300;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    color:#c68c00;
+    margin-bottom:50px;
+    font-family:'Playfair Display',serif;
+}
+
+.about{
+    text-align:center;
+    line-height:2;
+    font-size:18px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#c68c00;
+    margin-bottom:15px;
+}
+
+.unggulan{
+    background:#fff4d9;
+}
+
+.unggulan ul{
+    max-width:700px;
+    margin:auto;
+    font-size:20px;
+    line-height:2;
+}
+
+.kontak{
+    text-align:center;
+    line-height:2;
+    font-size:20px;
+}
+
+footer{
+    background:#2d2d2d;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:20px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>Keripik Pisang</h1>
+<p>Gurih, Renyah, Nagih!</p>
+<a href="#kontak" class="btn">Pesan Sekarang</a>
+</div>
+</header>
+
+<section>
+<h2 class="title">Tentang Kami</h2>
+
+<div class="about">
+<p>
+Keripik Pisang Makassar merupakan usaha camilan lokal yang menghadirkan
+keripik pisang berkualitas premium dari pisang pilihan.
+Diproses secara higienis, tanpa bahan pengawet, serta memiliki cita rasa
+gurih dan renyah yang cocok dinikmati bersama keluarga maupun teman.
+</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Produk Kami</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>🍌 Original</h3>
+<p>Rasa gurih alami dan renyah yang bikin ketagihan.</p>
+</div>
+
+<div class="card">
+<h3>🧀 Keju</h3>
+<p>Perpaduan keripik pisang dengan taburan keju yang lezat.</p>
+</div>
+
+<div class="card">
+<h3>🍫 Cokelat</h3>
+<p>Manis dan nikmat, disukai semua kalangan.</p>
+</div>
+
+<div class="card">
+<h3>🌶️ Balado</h3>
+<p>Pedas gurih dengan sensasi rasa yang menggugah selera.</p>
+</div>
+
+</div>
+</section>
+
+<section class="unggulan">
+<h2 class="title">Mengapa Memilih Kami?</h2>
+
+<ul>
+<li>✅ Pisang pilihan berkualitas premium</li>
+<li>✅ Tanpa bahan pengawet</li>
+<li>✅ Renyah dan gurih</li>
+<li>✅ Diproses secara higienis</li>
+<li>✅ Harga terjangkau</li>
+<li>✅ Cocok dijadikan oleh-oleh khas Makassar</li>
+</ul>
+
+</section>
+
+<section id="kontak">
+<h2 class="title">Hubungi Kami</h2>
+
+<div class="kontak">
+<p>📍 Makassar, Sulawesi Selatan</p>
+<p>📞 +62 857-5673-0354</p>
+<p>📷 Instagram : @Keripikpisang</p>
+<p><strong>Keripik Pisang</strong><br>
+Renyahnya Bikin Ketagihan, Rasanya Bikin Bahagia.</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Keripik Pisang Makassar | Gurih • Renyah • Nagih
+</footer>
+
+</body>
+</html>
